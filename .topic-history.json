@@ -1784,6 +1784,13 @@
       "slug": "spring-boot-로깅-전략-logback과-구조화-로그",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-11-29",
+      "title": "리눅스 파일 디스크립터와 ulimit 튜닝",
+      "slug": "리눅스-파일-디스크립터와-ulimit-튜닝",
+      "category": "서버/인프라",
+      "angle": null
     }
   ]
 }

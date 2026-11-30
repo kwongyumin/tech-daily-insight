@@ -1791,6 +1791,13 @@
       "slug": "리눅스-파일-디스크립터와-ulimit-튜닝",
       "category": "서버/인프라",
       "angle": null
+    },
+    {
+      "date": "2026-11-30",
+      "title": "HashiCorp Vault로 시크릿 관리 자동화하기",
+      "slug": "hashicorp-vault로-시크릿-관리-자동화하기",
+      "category": "서버/인프라",
+      "angle": null
     }
   ]
 }

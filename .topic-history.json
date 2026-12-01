@@ -1798,6 +1798,13 @@
       "slug": "hashicorp-vault로-시크릿-관리-자동화하기",
       "category": "서버/인프라",
       "angle": null
+    },
+    {
+      "date": "2026-12-01",
+      "title": "샤딩 키 선택 기준과 리샤딩 전략",
+      "slug": "샤딩-키-선택-기준과-리샤딩-전략",
+      "category": "데이터베이스",
+      "angle": null
     }
   ]
 }

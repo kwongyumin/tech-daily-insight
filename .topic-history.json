@@ -1805,6 +1805,13 @@
       "slug": "샤딩-키-선택-기준과-리샤딩-전략",
       "category": "데이터베이스",
       "angle": null
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Java NIO와 논블로킹 I/O 내부 동작 원리",
+      "slug": "java-nio와-논블로킹-io-내부-동작-원리",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

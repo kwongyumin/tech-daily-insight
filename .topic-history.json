@@ -1812,6 +1812,13 @@
       "slug": "java-nio와-논블로킹-io-내부-동작-원리",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-04",
+      "title": "Kubernetes StatefulSet과 상태 저장 워크로드 운영",
+      "slug": "kubernetes-statefulset과-상태-저장-워크로드-운영",
+      "category": "서버/인프라",
+      "angle": null
     }
   ]
 }

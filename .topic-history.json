@@ -1819,6 +1819,13 @@
       "slug": "kubernetes-statefulset과-상태-저장-워크로드-운영",
       "category": "서버/인프라",
       "angle": null
+    },
+    {
+      "date": "2026-12-05",
+      "title": "Spring Boot 예외 처리 전략과 ControllerAdvice 설계",
+      "slug": "spring-boot-예외-처리-전략과-controlleradvice-설계",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

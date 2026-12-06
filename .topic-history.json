@@ -1826,6 +1826,13 @@
       "slug": "spring-boot-예외-처리-전략과-controlleradvice-설계",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-06",
+      "title": "Kubernetes Ingress Controller 선택과 트래픽 라우팅",
+      "slug": "kubernetes-ingress-controller-선택과-트래픽-라우팅",
+      "category": "서버/인프라",
+      "angle": null
     }
   ]
 }

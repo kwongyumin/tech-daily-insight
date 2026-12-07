@@ -1833,6 +1833,13 @@
       "slug": "kubernetes-ingress-controller-선택과-트래픽-라우팅",
       "category": "서버/인프라",
       "angle": null
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Spring WebClient 논블로킹 HTTP 클라이언트 실전",
+      "slug": "spring-webclient-논블로킹-http-클라이언트-실전",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

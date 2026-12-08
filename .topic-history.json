@@ -1840,6 +1840,13 @@
       "slug": "spring-webclient-논블로킹-http-클라이언트-실전",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Argo Rollouts 프로그레시브 딜리버리 구성",
+      "slug": "argo-rollouts-프로그레시브-딜리버리-구성",
+      "category": "서버/인프라",
+      "angle": null
     }
   ]
 }

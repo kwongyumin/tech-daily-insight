@@ -1854,6 +1854,13 @@
       "slug": "컨테이너-이미지-취약점-스캐닝-파이프라인-구축",
       "category": "서버/인프라",
       "angle": null
+    },
+    {
+      "date": "2026-12-10",
+      "title": "QueryDSL로 타입 세이프 쿼리 작성하기",
+      "slug": "querydsl로-타입-세이프-쿼리-작성하기",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

@@ -1861,6 +1861,13 @@
       "slug": "querydsl로-타입-세이프-쿼리-작성하기",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-11",
+      "title": "Java 직렬화 취약점과 안전한 대안",
+      "slug": "java-직렬화-취약점과-안전한-대안",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

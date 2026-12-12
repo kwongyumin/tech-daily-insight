@@ -1868,6 +1868,13 @@
       "slug": "java-직렬화-취약점과-안전한-대안",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-12",
+      "title": "인덱스 자료구조 B-Tree와 LSM-Tree 비교",
+      "slug": "인덱스-자료구조-b-tree와-lsm-tree-비교",
+      "category": "데이터베이스",
+      "angle": null
     }
   ]
 }

@@ -1875,6 +1875,13 @@
       "slug": "인덱스-자료구조-b-tree와-lsm-tree-비교",
       "category": "데이터베이스",
       "angle": null
+    },
+    {
+      "date": "2026-12-13",
+      "title": "Spring Cache 추상화와 캐시 무효화 전략",
+      "slug": "spring-cache-추상화와-캐시-무효화-전략",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

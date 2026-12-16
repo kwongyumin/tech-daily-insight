@@ -1896,6 +1896,13 @@
       "slug": "postgresql-파티션-테이블-설계와-운영",
       "category": "데이터베이스",
       "angle": null
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Lombok 사용의 함정과 대안 패턴",
+      "slug": "lombok-사용의-함정과-대안-패턴",
+      "category": "Java/Spring",
+      "angle": null
     }
   ]
 }

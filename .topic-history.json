@@ -1910,6 +1910,13 @@
       "slug": "jpa-영속성-컨텍스트-동작-원리와-더티-체킹",
       "category": "Java/Spring",
       "angle": null
+    },
+    {
+      "date": "2026-12-18",
+      "title": "OAuth 2.0과 OpenID Connect 인증 흐름 완전 이해",
+      "slug": "oauth-20과-openid-connect-인증-흐름-완전-이해-아키텍처-설계와-트레이드오프",
+      "category": "네트워크",
+      "angle": "아키텍처 설계와 트레이드오프"
     }
   ]
 }

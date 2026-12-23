@@ -1945,6 +1945,13 @@
       "slug": "mtls-상호-인증과-서비스-간-보안-통신-운영-및-모니터링-전략",
       "category": "네트워크",
       "angle": "운영 및 모니터링 전략"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "DynamoDB 설계 원칙과 Single-Table Design",
+      "slug": "dynamodb-설계-원칙과-single-table-design-실전-마이그레이션-사례",
+      "category": "데이터베이스",
+      "angle": "실전 마이그레이션 사례"
     }
   ]
 }

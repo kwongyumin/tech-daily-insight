@@ -1952,6 +1952,13 @@
       "slug": "dynamodb-설계-원칙과-single-table-design-실전-마이그레이션-사례",
       "category": "데이터베이스",
       "angle": "실전 마이그레이션 사례"
+    },
+    {
+      "date": "2026-12-24",
+      "title": "TLS/SSL 인증서 원리와 HTTPS 설정 가이드",
+      "slug": "tlsssl-인증서-원리와-https-설정-가이드-비용-최적화-관점",
+      "category": "네트워크",
+      "angle": "비용 최적화 관점"
     }
   ]
 }

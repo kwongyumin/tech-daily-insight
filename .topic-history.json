@@ -1973,6 +1973,13 @@
       "slug": "flyway로-데이터베이스-마이그레이션-자동화-아키텍처-설계와-트레이드오프",
       "category": "데이터베이스",
       "angle": "아키텍처 설계와 트레이드오프"
+    },
+    {
+      "date": "2026-12-27",
+      "title": "Prometheus + Grafana Spring 앱 메트릭 시각화",
+      "slug": "prometheus-grafana-spring-앱-메트릭-시각화-비용-최적화-관점",
+      "category": "서버/인프라",
+      "angle": "비용 최적화 관점"
     }
   ]
 }

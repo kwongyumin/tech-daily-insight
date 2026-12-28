@@ -1980,6 +1980,13 @@
       "slug": "prometheus-grafana-spring-앱-메트릭-시각화-비용-최적화-관점",
       "category": "서버/인프라",
       "angle": "비용 최적화 관점"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "서비스 메시 Istio와 Spring Boot 연동 가이드",
+      "slug": "서비스-메시-istio와-spring-boot-연동-가이드-실전-마이그레이션-사례",
+      "category": "서버/인프라",
+      "angle": "실전 마이그레이션 사례"
     }
   ]
 }

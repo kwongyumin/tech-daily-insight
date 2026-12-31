@@ -2001,6 +2001,13 @@
       "slug": "terraform으로-클라우드-인프라-코드화-iac-성능-튜닝과-벤치마킹",
       "category": "서버/인프라",
       "angle": "성능 튜닝과 벤치마킹"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Spring Batch 5.x 대용량 데이터 처리 패턴",
+      "slug": "spring-batch-5x-대용량-데이터-처리-패턴-보안-및-규정-준수",
+      "category": "Java/Spring",
+      "angle": "보안 및 규정 준수"
     }
   ]
 }
